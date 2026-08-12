@@ -1,0 +1,1391 @@
+/* =========================================================
+   HARM JE BIRTHDAY.EXE
+   FINAL STYLE SHEET
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    background: #080b10;
+
+    color: #ffffff;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.hidden-section {
+    display: none !important;
+}
+
+
+/* =========================================================
+   LOCK SCREEN
+========================================================= */
+
+.screen {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #172033 0%,
+            #0d1117 50%,
+            #05070a 100%
+        );
+}
+
+
+/* =========================================================
+   VS CODE WINDOW
+========================================================= */
+
+.code-window {
+    width: 100%;
+    max-width: 850px;
+
+    background: #0d1117;
+
+    border: 1px solid #30363d;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.7),
+        0 0 80px rgba(88, 166, 255, 0.08);
+
+    animation: windowOpen 0.8s ease;
+}
+
+
+/* =========================================================
+   WINDOW HEADER
+========================================================= */
+
+.window-header {
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 18px;
+
+    background: #161b22;
+
+    border-bottom: 1px solid #30363d;
+}
+
+.window-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+
+    margin-right: 8px;
+
+    display: inline-block;
+}
+
+.red {
+    background: #ff5f56;
+}
+
+.yellow {
+    background: #ffbd2e;
+}
+
+.green {
+    background: #27c93f;
+}
+
+.file-name {
+    margin-left: 12px;
+
+    color: #8b949e;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TERMINAL
+========================================================= */
+
+.terminal {
+    min-height: 560px;
+
+    padding: 38px;
+
+    background:
+        linear-gradient(
+            rgba(13, 17, 23, 0.96),
+            rgba(13, 17, 23, 0.99)
+        );
+}
+
+
+/* =========================================================
+   CODE
+========================================================= */
+
+.code-line {
+    margin-bottom: 10px;
+
+    color: #c9d1d9;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+.keyword {
+    color: #ff7b72;
+}
+
+.variable {
+    color: #79c0ff;
+}
+
+.string {
+    color: #a5d6ff;
+}
+
+.number {
+    color: #d2a8ff;
+}
+
+
+/* =========================================================
+   TERMINAL LINES
+========================================================= */
+
+.terminal-line {
+    color: #8b949e;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+.prompt {
+    color: #58a6ff;
+}
+
+.success {
+    color: #7ee787;
+}
+
+
+/* =========================================================
+   LOCK CONTENT
+========================================================= */
+
+.lock-content {
+    text-align: center;
+
+    margin-top: 30px;
+}
+
+.lock-icon {
+    font-size: 50px;
+
+    margin-bottom: 10px;
+
+    animation: lockFloat 2s ease-in-out infinite;
+}
+
+.lock-content h1 {
+    font-family: Arial, sans-serif;
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff7b72,
+            #f778ba,
+            #d2a8ff,
+            #79c0ff
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.lock-content p {
+    color: #c9d1d9;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    margin-bottom: 8px;
+}
+
+.small-text {
+    color: #8b949e;
+
+    font-size: 13px;
+
+    display: block;
+
+    margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   PIN
+========================================================= */
+
+.pin-box {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+}
+
+#pinInput {
+    width: 85px;
+    height: 50px;
+
+    border: 1px solid #30363d;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #010409;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    font-size: 22px;
+
+    letter-spacing: 5px;
+
+    transition: 0.3s;
+}
+
+#pinInput:focus {
+    border-color: #58a6ff;
+
+    box-shadow:
+        0 0 20px rgba(88, 166, 255, 0.25);
+}
+
+
+/* =========================================================
+   UNLOCK BUTTON
+========================================================= */
+
+#unlockButton {
+    height: 50px;
+
+    padding: 0 22px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: #238636;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#unlockButton:hover {
+    background: #2ea043;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 25px rgba(46, 160, 67, 0.25);
+}
+
+#unlockButton:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+========================================================= */
+
+#errorMessage {
+    min-height: 22px;
+
+    margin-top: 16px;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   MAIN EXPERIENCE
+========================================================= */
+
+#birthdayContent {
+    width: 100%;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #241b35 0%,
+            #0d1117 55%,
+            #05070a 100%
+        );
+}
+
+
+/* =========================================================
+   EXPERIENCE SCREEN
+========================================================= */
+
+.experience-screen {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    animation: screenFade 0.8s ease;
+}
+
+
+/* =========================================================
+   TERMINAL CARD
+========================================================= */
+
+.terminal-card {
+    width: 100%;
+    max-width: 800px;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    border: 1px solid #30363d;
+
+    background: #0d1117;
+
+    box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.6);
+}
+
+.terminal-top {
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 16px;
+
+    background: #161b22;
+
+    border-bottom: 1px solid #30363d;
+
+    color: #8b949e;
+
+    font-size: 13px;
+}
+
+.terminal-top > span {
+    margin-left: 10px;
+}
+
+.terminal-body {
+    padding: 40px;
+
+    color: #c9d1d9;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+.terminal-green {
+    color: #7ee787;
+}
+
+.terminal-blue {
+    color: #79c0ff;
+}
+
+
+/* =========================================================
+   PROGRESS BAR
+========================================================= */
+
+.progress-container {
+    width: 100%;
+
+    height: 10px;
+
+    margin-top: 15px;
+
+    background: #21262d;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #58a6ff,
+            #a371f7,
+            #f778ba
+        );
+
+    border-radius: 20px;
+
+    transition: width 0.15s linear;
+}
+
+#progressPercent {
+    text-align: right;
+
+    color: #79c0ff;
+
+    margin-top: 7px;
+}
+
+#systemMessage {
+    color: #7ee787;
+}
+
+
+/* =========================================================
+   LETTER
+========================================================= */
+
+.letter-container {
+    width: 100%;
+
+    max-width: 750px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   ENVELOPE
+========================================================= */
+
+.envelope {
+    padding: 45px 30px;
+
+    border: 1px solid #30363d;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #161b22,
+            #0d1117
+        );
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+.envelope-top {
+    font-size: 65px;
+
+    margin-bottom: 15px;
+
+    animation: envelopeFloat 2s ease-in-out infinite;
+}
+
+.envelope-title {
+    font-family: Arial, sans-serif;
+
+    font-size: 28px;
+
+    margin-bottom: 25px;
+
+    color: #f0f6fc;
+}
+
+
+/* =========================================================
+   OPEN LETTER BUTTON
+========================================================= */
+
+#openLetter {
+    padding: 14px 26px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #8957e5,
+            #db61a2
+        );
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#openLetter:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 30px rgba(219, 97, 162, 0.25);
+}
+
+
+/* =========================================================
+   LETTER PAPER
+========================================================= */
+
+.hidden-letter {
+    display: none;
+}
+
+.letter {
+    text-align: left;
+
+    padding: 35px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff8f0,
+            #f7eadf
+        );
+
+    color: #292929;
+
+    box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.55);
+
+    animation: letterOpen 0.8s ease;
+}
+
+.letter-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-family: Georgia, serif;
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+}
+
+.letter-content {
+    font-family: Georgia, serif;
+
+    line-height: 1.8;
+
+    font-size: 16px;
+}
+
+.letter-content p {
+    margin-bottom: 15px;
+}
+
+.final-line {
+    font-weight: bold;
+
+    font-size: 18px;
+
+    margin-top: 20px;
+
+    color: #a33c5b;
+}
+
+
+/* =========================================================
+   CONTINUE BUTTON
+========================================================= */
+
+.continue-button {
+    margin-top: 20px;
+
+    padding: 12px 24px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: #21262d;
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.continue-button:hover {
+    background: #30363d;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   CAKE
+========================================================= */
+
+.cake-container {
+    text-align: center;
+
+    position: relative;
+}
+
+.cake-container h1 {
+    font-family: Arial, sans-serif;
+
+    font-size: 44px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff7b72,
+            #f778ba,
+            #d2a8ff,
+            #79c0ff
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    margin-bottom: 5px;
+}
+
+.cake-container h2 {
+    font-family: Arial, sans-serif;
+
+    color: #ffffff;
+
+    margin-bottom: 45px;
+
+    font-size: 28px;
+}
+
+
+/* =========================================================
+   CAKE BODY
+========================================================= */
+
+.cake {
+    width: 300px;
+
+    height: 220px;
+
+    position: relative;
+
+    margin: auto;
+}
+
+.cake-bottom {
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 300px;
+
+    height: 100px;
+
+    border-radius: 15px 15px 20px 20px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ff9ac2,
+            #d9578b
+        );
+
+    box-shadow:
+        inset 0 -15px 0 rgba(0, 0, 0, 0.08),
+        0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.cake-middle {
+    position: absolute;
+
+    bottom: 80px;
+
+    left: 25px;
+
+    width: 250px;
+
+    height: 70px;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffd1e2,
+            #ff9ac2
+        );
+}
+
+.cake-top {
+    position: absolute;
+
+    bottom: 140px;
+
+    left: 45px;
+
+    width: 210px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    background: #fff0f6;
+
+    border: 3px solid #ff9ac2;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   CANDLES
+========================================================= */
+
+.candle {
+    position: absolute;
+
+    bottom: 170px;
+
+    width: 16px;
+
+    height: 55px;
+
+    border-radius: 5px 5px 3px 3px;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #ffffff 0,
+            #ffffff 6px,
+            #ff7eb6 6px,
+            #ff7eb6 12px
+        );
+
+    z-index: 5;
+}
+
+.candle-1 {
+    left: 85px;
+}
+
+.candle-2 {
+    left: 142px;
+}
+
+.candle-3 {
+    right: 85px;
+}
+
+
+/* =========================================================
+   FLAMES
+========================================================= */
+
+.flame {
+    position: absolute;
+
+    width: 16px;
+
+    height: 22px;
+
+    top: -22px;
+
+    left: 0;
+
+    border-radius:
+        50%
+        50%
+        50%
+        50%;
+
+    background:
+        radial-gradient(
+            circle at 50% 70%,
+            #fff7a8 0%,
+            #ffbd2e 45%,
+            #ff7b00 75%
+        );
+
+    transform-origin: bottom;
+
+    animation:
+        flame 0.6s ease-in-out infinite alternate;
+}
+
+
+/* =========================================================
+   NUMBER 21
+========================================================= */
+
+.cake-number {
+    margin-top: 15px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 50px;
+
+    font-weight: bold;
+
+    color: #ffd1e2;
+
+    text-shadow:
+        0 0 20px rgba(255, 154, 194, 0.5);
+}
+
+.wish-text {
+    margin-top: 10px;
+
+    color: #d8b4fe;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   WISH BUTTON
+========================================================= */
+
+.wish-button {
+    margin-top: 25px;
+
+    padding: 14px 28px;
+
+    border: 0;
+
+    border-radius: 30px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff7eb6,
+            #a371f7
+        );
+
+    color: #ffffff;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 10px 30px rgba(163, 113, 247, 0.25);
+}
+
+.wish-button:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 15px 40px rgba(255, 126, 182, 0.35);
+}
+
+
+/* =========================================================
+   FINAL SCREEN
+========================================================= */
+
+.final-content {
+    position: relative;
+
+    text-align: center;
+
+    max-width: 800px;
+
+    padding: 40px;
+
+    z-index: 10;
+}
+
+.final-emoji {
+    font-size: 80px;
+
+    animation:
+        finalCake 1.5s ease-in-out infinite;
+}
+
+.final-content h1 {
+    font-family: Arial, sans-serif;
+
+    font-size: 55px;
+
+    margin-top: 15px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff7b72,
+            #f778ba,
+            #d2a8ff,
+            #79c0ff
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.final-content h2 {
+    font-family: Arial, sans-serif;
+
+    font-size: 32px;
+
+    margin-top: 10px;
+}
+
+.final-content p {
+    font-family: Arial, sans-serif;
+
+    color: #c9d1d9;
+
+    font-size: 18px;
+
+    margin-top: 20px;
+}
+
+.final-small {
+    max-width: 600px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    line-height: 1.6;
+}
+
+.success-code {
+    margin-top: 25px;
+
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    border: 1px solid #30363d;
+
+    border-radius: 8px;
+
+    color: #8b949e;
+
+    font-family: Consolas, monospace;
+
+    background: #0d1117;
+}
+
+.success-code span {
+    color: #7ee787;
+}
+
+
+/* =========================================================
+   CONFETTI
+========================================================= */
+
+.confetti-container {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: -1;
+}
+
+.confetti {
+    position: absolute;
+
+    top: -20px;
+
+    width: 10px;
+
+    height: 18px;
+
+    animation:
+        confettiFall linear forwards;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes windowOpen {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+@keyframes screenFade {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes lockFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes envelopeFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes letterOpen {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+@keyframes flame {
+
+    from {
+        transform:
+            scaleY(0.85)
+            rotate(-3deg);
+    }
+
+    to {
+        transform:
+            scaleY(1.1)
+            rotate(3deg);
+    }
+}
+
+@keyframes finalCake {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+}
+
+@keyframes confettiFall {
+
+    from {
+        transform:
+            translateY(-20px)
+            rotate(0deg);
+    }
+
+    to {
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        overflow: hidden;
+    }
+
+    .screen {
+        padding: 12px;
+    }
+
+    .terminal {
+        padding: 22px;
+
+        min-height: 540px;
+    }
+
+    .code-line {
+        font-size: 11px;
+    }
+
+    .terminal-line {
+        font-size: 11px;
+    }
+
+    .lock-content {
+        margin-top: 25px;
+    }
+
+    .lock-icon {
+        font-size: 42px;
+    }
+
+    .lock-content h1 {
+        font-size: 29px;
+    }
+
+    .lock-content p {
+        font-size: 14px;
+    }
+
+    .pin-box {
+        flex-direction: column;
+    }
+
+    #pinInput {
+        width: 120px;
+    }
+
+    #unlockButton {
+        width: 120px;
+    }
+
+    .terminal-card {
+        max-width: 95%;
+    }
+
+    .terminal-body {
+        padding: 25px;
+
+        font-size: 12px;
+    }
+
+    .letter {
+        padding: 25px;
+
+        max-height: 85vh;
+
+        overflow-y: auto;
+    }
+
+    .letter-content {
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+    .envelope {
+        padding: 35px 20px;
+    }
+
+    .envelope-title {
+        font-size: 23px;
+    }
+
+    .cake-container h1 {
+        font-size: 34px;
+    }
+
+    .cake-container h2 {
+        font-size: 24px;
+
+        margin-bottom: 35px;
+    }
+
+    .cake {
+        transform: scale(0.8);
+
+        margin-top: -15px;
+
+        margin-bottom: -20px;
+    }
+
+    .final-content {
+        padding: 25px;
+    }
+
+    .final-emoji {
+        font-size: 60px;
+    }
+
+    .final-content h1 {
+        font-size: 38px;
+    }
+
+    .final-content h2 {
+        font-size: 26px;
+    }
+
+    .final-content p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL DEVICES
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .terminal {
+        padding: 16px;
+    }
+
+    .lock-content h1 {
+        font-size: 25px;
+    }
+
+    .code-line {
+        font-size: 9px;
+    }
+
+    .terminal-line {
+        font-size: 10px;
+    }
+
+    .cake {
+        transform: scale(0.65);
+
+        margin-top: -35px;
+
+        margin-bottom: -55px;
+    }
+
+    .final-content h1 {
+        font-size: 32px;
+    }
+
+}

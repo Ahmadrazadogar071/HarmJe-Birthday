@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Harm Je | Birthday.exe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         LOCK SCREEN
+    ========================================== -->
+
+    <section id="lockScreen" class="screen">
+
+        <div class="code-window">
+
+            <div class="window-header">
+
+                <div class="window-buttons">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+
+                <div class="file-name">
+                    HarmJe_Birthday.js
+                </div>
+
+            </div>
+
+
+            <div class="terminal">
+
+                <div class="code-line">
+                    <span class="keyword">const</span>
+                    <span class="variable">birthdayGirl</span>
+                    =
+                    <span class="string">"Harm Je"</span>;
+                </div>
+
+                <div class="code-line">
+                    <span class="keyword">const</span>
+                    <span class="variable">birthday</span>
+                    =
+                    <span class="string">"22 August"</span>;
+                </div>
+
+                <div class="code-line">
+                    <span class="keyword">const</span>
+                    <span class="variable">turningAge</span>
+                    =
+                    <span class="number">21</span>;
+                </div>
+
+                <br>
+
+                <div class="terminal-line">
+                    <span class="prompt">&gt;</span>
+                    Initializing Birthday.exe...
+                </div>
+
+                <div class="terminal-line">
+                    <span class="prompt">&gt;</span>
+                    Loading birthday package...
+                </div>
+
+                <div class="terminal-line success">
+                    <span class="prompt">&gt;</span>
+                    Birthday package loaded ✓
+                </div>
+
+                <br>
+
+
+                <div class="lock-content">
+
+                    <div class="lock-icon">
+                        🔐
+                    </div>
+
+                    <h1>
+                        Birthday Access
+                    </h1>
+
+                    <p>
+                        A special surprise is waiting for you.
+                    </p>
+
+                    <span class="small-text">
+                        Enter your age to continue
+                    </span>
+
+
+                    <div class="pin-box">
+
+                        <input
+                            type="password"
+                            id="pinInput"
+                            maxlength="2"
+                            placeholder="••"
+                            autocomplete="off"
+                        >
+
+                        <button id="unlockButton">
+                            UNLOCK
+                            <span>🔓</span>
+                        </button>
+
+                    </div>
+
+
+                    <div id="errorMessage"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         BIRTHDAY MAIN EXPERIENCE
+    ========================================== -->
+
+    <main id="birthdayContent" class="hidden">
+
+
+        <!-- =====================================
+             TERMINAL INTRO
+        ====================================== -->
+
+        <section id="introScreen" class="experience-screen">
+
+            <div class="terminal-card">
+
+                <div class="terminal-top">
+
+                    <div class="window-buttons">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+
+                    <span>
+                        birthday_terminal.exe
+                    </span>
+
+                </div>
+
+
+                <div class="terminal-body">
+
+                    <p>
+                        <span class="terminal-green">
+                            harmje@birthday
+                        </span>
+                        :
+                        <span class="terminal-blue">
+                            ~
+                        </span>
+                        $
+                        npm run birthday
+                    </p>
+
+                    <br>
+
+                    <p id="loadingText">
+                        Installing happiness...
+                    </p>
+
+                    <div class="progress-container">
+
+                        <div
+                            id="progressBar"
+                            class="progress-bar"
+                        ></div>
+
+                    </div>
+
+                    <p id="progressPercent">
+                        0%
+                    </p>
+
+                    <br>
+
+                    <p id="systemMessage">
+                        Preparing something special...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LETTER SCREEN
+        ====================================== -->
+
+        <section
+            id="letterScreen"
+            class="experience-screen hidden-section"
+        >
+
+            <div class="letter-container">
+
+                <div class="envelope">
+
+                    <div class="envelope-top">
+                        💌
+                    </div>
+
+                    <p class="envelope-title">
+                        A Little Birthday Message
+                    </p>
+
+                    <button id="openLetter">
+                        OPEN LETTER
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="letter"
+                    class="letter hidden-letter"
+                >
+
+                    <div class="letter-header">
+                        <span>Dear Harm Je,</span>
+                        <span>❤️</span>
+                    </div>
+
+
+                    <div class="letter-content">
+
+                        <p>
+                            Today is not just another day;
+                            it is the day a very special person
+                            was born.
+                        </p>
+
+                        <p>
+                            May your 21st year bring you
+                            happiness, success and countless
+                            beautiful memories.
+                        </p>
+
+                        <p>
+                            Keep smiling, keep learning,
+                            and keep being the amazing person
+                            you are.
+                        </p>
+
+                        <p>
+                            May every dream you are working
+                            for slowly turn into reality.
+                        </p>
+
+                        <p>
+                            I hope this new chapter of your
+                            life brings you more reasons to
+                            smile every single day.
+                        </p>
+
+                        <p>
+                            Wishing you a beautiful birthday
+                            and an even more beautiful year ahead.
+                        </p>
+
+                        <p class="final-line">
+                            Happy 21st Birthday, Harm Je! 🎂❤️
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        id="continueToCake"
+                        class="continue-button"
+                    >
+                        CONTINUE ✨
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CAKE SCREEN
+        ====================================== -->
+
+        <section
+            id="cakeScreen"
+            class="experience-screen hidden-section"
+        >
+
+            <div class="cake-container">
+
+                <h1>
+                    Happy Birthday
+                </h1>
+
+                <h2>
+                    Harm Je ❤️
+                </h2>
+
+
+                <div class="cake">
+
+                    <div class="candle candle-1">
+                        <span class="flame"></span>
+                    </div>
+
+                    <div class="candle candle-2">
+                        <span class="flame"></span>
+                    </div>
+
+                    <div class="candle candle-3">
+                        <span class="flame"></span>
+                    </div>
+
+
+                    <div class="cake-top"></div>
+
+                    <div class="cake-middle"></div>
+
+                    <div class="cake-bottom"></div>
+
+                </div>
+
+
+                <div class="cake-number">
+                    21
+                </div>
+
+
+                <p class="wish-text">
+                    ✨ Make a wish ✨
+                </p>
+
+
+                <button
+                    id="wishButton"
+                    class="wish-button"
+                >
+                    🎉 MAKE A WISH 🎉
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FINAL SCREEN
+        ====================================== -->
+
+        <section
+            id="finalScreen"
+            class="experience-screen hidden-section"
+        >
+
+            <div class="final-content">
+
+                <div class="final-emoji">
+                    🎂
+                </div>
+
+                <h1>
+                    HAPPY BIRTHDAY!
+                </h1>
+
+                <h2>
+                    Harm Je ❤️
+                </h2>
+
+                <p>
+                    Version 21.0 successfully launched.
+                </p>
+
+                <p class="final-small">
+                    May your life always be full of
+                    happiness, success and beautiful moments.
+                </p>
+
+                <div class="success-code">
+                    STATUS: <span>HAPPY_21</span>
+                </div>
+
+                <div class="confetti-container"></div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
